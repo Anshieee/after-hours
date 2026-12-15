@@ -1,0 +1,12 @@
+# Study list
+
+[Visual sequence](../references/BOARD.md) · [Anime Architecture backgrounds](https://www.riekeles.com/anime-architecture) · [Studio Ghibli stills](https://www.ghibli.jp/works/mimi/) · [Suppose Design Office](https://mag.tecture.jp/project/20200525-chiyoda-ichibancho-office/) · [Stray environment process](https://www.unrealengine.com/developer-interviews/28-people-and-two-cats-inside-the-making-of-stray) · [Nintendo on lockers](https://www.nintendo.com/au/news-and-articles/ask-the-developer-vol-7-splatoon-3-chapter-2/)
+
+## Engineering precedents
+
+- [Bruno Simon](https://github.com/brunosimon/folio-2025) for world updates and Blender workflow. [Hyperfy](https://github.com/hyperfy-xyz/hyperfy), [WorkAdventure](https://github.com/workadventure/workadventure) and [Melo](https://github.com/saphalpdyl/melo) for room semantics. Study licenses before reusing anything.
+- [Pixel Agents](https://github.com/pablodelucca/pixel-agents) for event lifecycles. [Agent Office](https://github.com/Munizada/agent-office) for the distinction between a simulation and CLI execution. [T3 Code](https://github.com/pingdotgg/t3code) and [OpenCode Team Room](https://github.com/Anshieee/opencode-team-room) for provider and collaboration ideas. No dependency on these projects.
+- [R3F](https://r3f.docs.pmnd.rs/) · [Drei](https://github.com/pmndrs/drei) · [Rapier](https://github.com/pmndrs/react-three-rapier) · [Ecctrl](https://github.com/pmndrs/ecctrl) · [Recast](https://github.com/isaac-mason/recast-navigation-js) · [VRM](https://github.com/pixiv/three-vrm) · [glTF Transform](https://gltf-transform.dev/) · [Poly Haven](https://polyhaven.com/) · [ambientCG](https://ambientcg.com/)
+- [Colyseus](https://docs.colyseus.io/state) · [LiveKit spatial audio](https://github.com/livekit-examples/spatial-audio) · [Media grants](https://docs.livekit.io/frontends/reference/tokens-grants/)
+- [Codex App Server](https://developers.openai.com/codex/app-server/) · [Claude hooks](https://code.claude.com/docs/en/hooks) · [Kiro](https://kiro.dev/docs/hooks/types/) · [Antigravity](https://antigravity.google/docs/hooks/) · [Hermes](https://github.com/NousResearch/hermes-agent) · [OpenCode API](https://opencode.ai/docs/build/api)
+- [OpenCode agents](https://opencode.ai/docs/agents/) · [Providers](https://opencode.ai/docs/providers/) · [Go](https://opencode.ai/docs/go/) · [CLI](https://opencode.ai/docs/cli/commands)

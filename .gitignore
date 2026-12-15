@@ -1,0 +1,13 @@
+.env*
+!.env.example
+node_modules/
+dist/
+coverage/
+.opencode/node_modules/
+.opencode/agents/ah-*.md
+*.log
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
